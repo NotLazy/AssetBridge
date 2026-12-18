@@ -1,0 +1,70 @@
+AssetBridge Restricted Use and No-Redistribution License
+Version 1.0 — effective 2026-12-18
+SPDX-License-Identifier: LicenseRef-AssetBridge-Restricted
+
+Copyright (c) 2026 TLC addon project contributors. All rights reserved.
+
+1. Scope
+
+These terms apply to AssetBridge-authored source code, scripts, documentation,
+generated framework metadata and compiled versions of that software (the
+"Software"). Third-party components identified in THIRD-PARTY-NOTICES.md or
+their own license notices are excluded and remain governed by their respective
+licenses. These terms do not restrict rights granted by those third-party
+licenses and do not grant rights to game assets, game code or trademarks.
+
+2. Limited permission
+
+Subject to these terms, you may download, inspect, build, run, make private
+backup copies of, and privately modify the Software for your own use. You may
+use independently authored addons that interoperate with AssetBridge. You may
+publish links to official AssetBridge downloads and distribute your own addons
+that do not include AssetBridge source code or binaries.
+
+3. Redistribution prohibited
+
+Except with prior written permission from the applicable copyright holders,
+you may not publish, upload, mirror, share, sell, sublicense or otherwise
+redistribute the Software, or substantial portions of it, in source or binary
+form, whether original or modified. This includes redistribution in modpacks,
+repackaged downloads, other projects, derivative distributions or unofficial
+releases. Permission for private use or modification does not grant permission
+to distribute the resulting code or binaries. No general redistribution or
+open-source license is granted for AssetBridge-authored material.
+
+4. Public hosting and existing rights
+
+Nothing in these terms limits rights required by applicable law or permissions
+necessarily granted under the terms of a hosting service used by the copyright
+holders. In particular, where this repository is public on GitHub, GitHub's
+Terms of Service govern platform-provided viewing and forking rights. Those
+platform permissions do not create additional redistribution rights beyond
+their scope. These terms do not withdraw permissions already validly granted
+for earlier copies under a previous license.
+
+5. Notices and contributions
+
+Retain applicable copyright and license notices in copies permitted under
+these terms. You may submit proposed changes directly to the official
+AssetBridge project. By intentionally submitting a contribution for inclusion,
+you authorize the official project to use, modify and distribute that
+contribution as part of AssetBridge under these terms, unless a different
+written agreement applies. You must have the rights needed to grant that
+permission. This does not transfer ownership of your contribution.
+
+6. Termination
+
+The permissions granted by this license terminate if you materially breach
+these terms. This does not terminate independent rights under third-party
+licenses, applicable law or earlier valid license grants.
+
+7. Disclaimer
+
+To the maximum extent permitted by applicable law, the Software is provided
+"AS IS", without warranties or conditions of any kind, express or implied,
+including merchantability, fitness for a particular purpose and
+noninfringement. The copyright holders and contributors are not liable for
+claims, damages or other liability arising from the Software or its use.
+
+For permissions beyond these terms, contact the official project maintainer:
+https://github.com/NotLazy/AssetBridge

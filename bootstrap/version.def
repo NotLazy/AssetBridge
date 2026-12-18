@@ -1,0 +1,19 @@
+LIBRARY version
+EXPORTS
+GetFileVersionInfoA=AB_forward_0 @1
+GetFileVersionInfoByHandle=AB_forward_1 @2
+GetFileVersionInfoExA=AB_forward_2 @3
+GetFileVersionInfoExW=AB_forward_3 @4
+GetFileVersionInfoSizeA=AB_forward_4 @5
+GetFileVersionInfoSizeExA=AB_forward_5 @6
+GetFileVersionInfoSizeExW=AB_forward_6 @7
+GetFileVersionInfoSizeW=AB_forward_7 @8
+GetFileVersionInfoW=AB_forward_8 @9
+VerFindFileA=AB_forward_9 @10
+VerFindFileW=AB_forward_10 @11
+VerInstallFileA=AB_forward_11 @12
+VerInstallFileW=AB_forward_12 @13
+VerLanguageNameA=AB_forward_13 @14
+VerLanguageNameW=AB_forward_14 @15
+VerQueryValueA=AB_forward_15 @16
+VerQueryValueW=AB_forward_16 @17

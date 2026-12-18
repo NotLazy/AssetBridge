@@ -1,0 +1,30 @@
+[package]
+name = "assetbridge-runtime"
+version = "0.4.1"
+edition = "2024"
+license-file = "../LICENSE.txt"
+
+[lib]
+crate-type = ["staticlib", "rlib"]
+
+[dependencies]
+anyhow = "1"
+mlua = { version = "0.11", features = ["lua54", "vendored", "serialize", "error-send"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha1 = "0.10"
+sha2 = "0.10"
+flate2 = "1"
+cityhasher = "0.1"
+retoc = { path = "../vendor/retoc/retoc" }
+
+[patch."https://github.com/trumank/repak.git"]
+oodle_loader = { path = "../offline-oodle" }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+
+[[bin]]
+name = "template-generator"
+path = "../common/template_generator.rs"
