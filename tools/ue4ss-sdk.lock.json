@@ -1,0 +1,10 @@
+{
+  "source_repository": "https://github.com/UE4SS-RE/RE-UE4SS.git",
+  "source_commit": "8f7b2ca3c259df527c743a1568c400b61a1475cf",
+  "fmt_repository": "https://github.com/fmtlib/fmt.git",
+  "fmt_commit": "40626af88bd7df9a5fb80be7b25ac85b122d6c21",
+  "archive_url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental/zDEV-UE4SS_v3.0.1-1142-g8f7b2ca3.zip",
+  "archive_sha256": "0575a8fc61b74221712138a10f8e71c5c00069240f900801d8699cd56d12f8e7",
+  "dll_entry": "ue4ss/UE4SS.dll",
+  "dll_sha256": "e14657eec1c3fb08d1d0e4d5b24f69a9343cd06359e1af27ae6c9c84c5f010cf"
+}
